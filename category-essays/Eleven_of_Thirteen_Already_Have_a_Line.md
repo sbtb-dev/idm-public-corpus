@@ -10,13 +10,13 @@ In December 2026 the IAB published the *Gaming Outcomes Framework*. It is a deci
 
 Much of it is good work. It says that "**campaign delivery is not an outcome**" (page 2). It separates diagnostic metrics from proof (page 3). It lists the common overclaim for each format (pages 7 to 10). These rules are worth keeping.
 
-The Activation-to-Outcome Map (on page 6) maps thirteen rows. The question is simple. **For each row, does a media plan already have a line (in a media plan) that buys the same unit from sellers outside gaming?**
+The Activation-to-Outcome Map (on page 6) maps thirteen rows. The question is simple. **For each row, does a media plan already have a line that buys the same unit from sellers outside gaming?**
 
 ## The table, reconstructed
 
 The IAB's map allows readers to, "start with the outcome you want to achieve and use that column to identify gaming activation options worth exploring."
 
-The table below borrows the first two columns come from the IAB's pages. The third column is added for this piece, and the test for it is: does a media already has a line that buys the same unit from sellers outside gaming. The last column lists what the framework adds for that row that is specific to gaming.
+The table below borrows the first two columns from the IAB's pages. The third column is added for this piece, and the test for it is: does a media plan already have a line that buys the same unit from sellers outside gaming. The last column lists what the framework adds for that row that is specific to gaming.
 
 ![Table of the IAB's thirteen gaming activations, with the line a plan already holds for each](IAB_Gaming_Outcomes_Full_Map.png)
 
@@ -108,7 +108,7 @@ The map on page 6 lists activations in and around games. It has no row for an au
 ## What this piece claims, and what it does not
 
 - This is a reading of the IAB's tables. The IAB does not state the conclusion drawn here.
-- The assignment of lines a plan already holds is this piece's suggestion — not the IAB's position. However. you can test each row with one question: does a seller outside gaming sell the same unit?
+- The assignment of lines a plan already holds is this piece's suggestion — not the IAB's position. However, you can test each row with one question: does a seller outside gaming sell the same unit?
 - The piece does not say that gaming supply is weak, or that a brand should buy less of it. A gaming unit that wins its line belongs in the plan.
 
 ## Sources
